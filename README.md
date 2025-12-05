@@ -88,4 +88,4 @@ COPY (
     type
   ) AS properties
 FROM read_parquet('./data/detroit_buildings.parquet')) TO STDOUT (FORMAT json);
-" | tippecanoe -o ./data/detroit_buildings.pmtiles --force -l buildings -rg -rg --drop-densest-as-needed --extend-zooms-if-still-dropping --maximum-tile-bytes=2500000 --progress-interval=10 -z 16
+" | tippecanoe -o ./data/detroit_buildings.pmtiles --force -l buildings -rg -rg --drop-densest-as-needed --extend-zooms-if-still-dropping --maximum-tile-bytes=2500000 --progress-interval=10 -z 18
